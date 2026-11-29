@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795498212,
-        "narHash": "sha256-idScbgCS8DI9tlEvEflMbqB884C82fGUjGqE0GgKxRo=",
+        "lastModified": 1795964474,
+        "narHash": "sha256-c767c92LMVKT6RdHPqx5eGrNqGRf2Ux2w6GkOvQhaHY=",
         "owner": "yarok-k",
         "repo": "barricade-bar",
-        "rev": "5d6cad1eadca1edb4cedfec1eacf085b006c10f8",
+        "rev": "89be446bfccb6ae00be6eccd66fbfc7aca55357f",
         "type": "github"
       },
       "original": {
@@ -27,11 +27,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795617275,
-        "narHash": "sha256-24x/6xRrGgAlBL87xmBphGVIviERYX1tzy7ECiMGTxU=",
+        "lastModified": 1795964252,
+        "narHash": "sha256-AoRCShN1sEGCZ9Wo9IfeITzFVYADKUaNggBoqX9ja10=",
         "owner": "yarok-k",
         "repo": "barricade-notifications",
-        "rev": "c6ecca2866d4f729ea69f31defab7d74abab97ea",
+        "rev": "6b8a5e109bcef464dba769cdaf75f0703efb7481",
         "type": "github"
       },
       "original": {
@@ -47,11 +47,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794733831,
-        "narHash": "sha256-7g4FyYPxtUz3D2neMn3ud7W40viyxT9JhxJ3aYGaym8=",
+        "lastModified": 1795964535,
+        "narHash": "sha256-3rceGRa+u3KPahI9erQCaRC3g1QpWvgMVxF2zq8W5Tc=",
         "owner": "yarok-k",
         "repo": "barricade-sound",
-        "rev": "4891e3a38af437a98be05e0c0e6c87bd88476a20",
+        "rev": "31ffe45464349e506ef064db896975ff30389b8c",
         "type": "github"
       },
       "original": {
@@ -67,11 +67,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794689241,
-        "narHash": "sha256-Upm6TK6WuBjqZFC92K0zebybDUirC7dr7bDrHByRQYY=",
+        "lastModified": 1795964562,
+        "narHash": "sha256-YPJUXBF5gEMgTLJpFWX5Xk1jQdUwV5PzQl80jNcOQ78=",
         "owner": "yarok-k",
         "repo": "barricade-wallpaper",
-        "rev": "c51a5ad7a88c86c5174ab1811dffefe272094b77",
+        "rev": "b4ecf9681e4f0bb671421737b1af4208acfffda2",
         "type": "github"
       },
       "original": {

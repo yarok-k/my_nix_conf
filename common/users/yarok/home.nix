@@ -11,7 +11,6 @@
   ];
   home.packages = [
     #stable pakages
-    pkgs.fastfetch
     pkgs.obsidian
     pkgs.nextcloud-client
     pkgs.onlyoffice-desktopeditors
