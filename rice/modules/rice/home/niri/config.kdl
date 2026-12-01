@@ -63,19 +63,7 @@ input {
 //========================================================================================
 //==== DISPLAY SETTINGS (wiki: https://niri-wm.github.io/niri/Configuration:-Outputs) ====
 //========================================================================================
-output "DP-1" {
-    mode "2560x1440@59.951"
-    scale 1
-    transform "270"
-    position x=0 y=0
-}
-output "DP-2" {
-    mode "2560x1440@144.006"
-    scale 1
-    transform "normal"
-    position x=1440 y=450
-    focus-at-startup
-}
+include "~/.config/barricade/outputs.kdl"
 
 // Settings that influence how windows are positioned and sized.
 // Find more information on the wiki:
@@ -293,13 +281,7 @@ window-rule {
 }
 
 // barricade
-spawn-at-startup "barricade-bar"
-spawn-at-startup "barricade-notifications"
-spawn-at-startup "barricade-wallpaper" "-f" "~/Nextcloud/Photos/Wallpapers/HXSxMZBbsAAGOlj.jpg"
-layer-rule {
-    match namespace="^wallpaper$"
-    place-within-backdrop true
-}
+include "~/.config/barricade/barricade.kdl"
 
 
 // Правила для Telegram Media Viewer
@@ -346,7 +328,7 @@ window-rule {
 
 // Example: block out two password managers from screen capture.
 // (This example rule is commented out with a "/-" in front.)
-/-window-rule {
+window-rule {
     match app-id=r#"^org\.keepassxc\.KeePassXC$"#
     match app-id=r#"^org\.gnome\.World\.Secrets$"#
 
@@ -358,7 +340,7 @@ window-rule {
 
 // Example: enable rounded corners for all windows.
 // (This example rule is commented out with a "/-" in front.)
-/-window-rule {
+window-rule {
     geometry-corner-radius 12
     clip-to-geometry true
 }

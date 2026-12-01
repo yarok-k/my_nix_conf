@@ -1,8 +1,9 @@
 { pkgs, pkgs-unstable, inputs, ... }:
 {
-  home.stateVersion = "26.05"; # Ваша версия состояния Home Manager
   home.packages = [
       pkgs.lmstudio
       pkgs.opencode
+      pkgs-unstable.antigravity-cli
+      pkgs-unstable.antigravity-ide
   ];
 }

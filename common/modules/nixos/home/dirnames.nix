@@ -1,6 +1,5 @@
 {config,...}:
 {
-  home.stateVersion = "26.05";
   xdg.userDirs = {
     enable = true;
     desktop = "${config.home.homeDirectory}/Desktop";
