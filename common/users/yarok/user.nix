@@ -1,4 +1,4 @@
-{ config, lib, pkgs, inputs, pkgs-unstable,  isrice, ... }:
+{ config, lib, pkgs, inputs, pkgs-unstable,  isrice, hostname, ... }:
 
 {
   programs.fish.enable = true;
@@ -8,11 +8,12 @@
     extraGroups = [ "wheel" "networkmanager" "docker" ];
     shell = pkgs.fish;
   };
-
   home-manager = {
     useGlobalPkgs = true;
     useUserPackages = true;
-    extraSpecialArgs = { inherit inputs pkgs-unstable; }; # Передаем аргументы в home.nix
+    extraSpecialArgs = {
+      inherit inputs pkgs-unstable hostname;
+    }; # Передаем аргументы в home.nix
     sharedModules = [
       inputs.nix-flatpak.homeManagerModules.nix-flatpak # Добавляем модуль nix-flatpak
     ];

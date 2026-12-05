@@ -7,19 +7,11 @@
         ]
       },
       "locked": {
-<<<<<<< HEAD
-        "lastModified": 1796278706,
-        "narHash": "sha256-fAAT8FwTsEtJPPrVu03ZsUH9ttCxkvSddi7ImGWIr50=",
+        "lastModified": 1796498120,
+        "narHash": "sha256-0MrBX7hHps7LTe+BE+9Dcrd6fc8CfYXnmEX3WF+mxVA=",
         "owner": "yarok-k",
         "repo": "barricade-bar",
-        "rev": "9cec3a2ee4aaa2ccd2522b55aafad265f8a40ef2",
-=======
-        "lastModified": 1796495900,
-        "narHash": "sha256-xzwiGYuwq+uU1JKI8AKTiBo2O73kFI0ml6zU0xRhbUs=",
-        "owner": "yarok-k",
-        "repo": "barricade-bar",
-        "rev": "4176ac34eb1c85518895438c49d447ef8ae38e93",
->>>>>>> d8c0859 (add: common/modules/nixos/system/security.nix,rice/modules/rice/home/barricade/desktop/config.bst rice/modules/rice/home/barricade/desktop/outputs.kdl)
+        "rev": "d9ff07a3930fcec4dcdc5583467d8fe19916216a",
         "type": "github"
       },
       "original": {
@@ -35,11 +27,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796384608,
-        "narHash": "sha256-6+5Fvm/uiBekFi7QCJYdWscdCbwqX02db7X6xzdZToU=",
+        "lastModified": 1796498120,
+        "narHash": "sha256-oS+G846hvNJd2gY3RczueBdtNwhefyyp0P0xlknx72A=",
         "owner": "yarok-k",
         "repo": "barricade-notifications",
-        "rev": "d3476cd3ffc1004aba4f2aced628359df8e3f388",
+        "rev": "f8747a71747701ffa719ad0a7d8ef3b36975817b",
         "type": "github"
       },
       "original": {
@@ -55,11 +47,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796278552,
-        "narHash": "sha256-jzG7kJHDPGY6YthEa6FqVWPu/aqVJXWH5XdzAUmCs9E=",
+        "lastModified": 1796498120,
+        "narHash": "sha256-OnjfaFs/H5nL91Utdu+OGdY7oC7yniAoEJ5iI5bjR+s=",
         "owner": "yarok-k",
         "repo": "barricade-sound",
-        "rev": "abce600127dfd3cd20dada8efaf7512fc9edbbd9",
+        "rev": "3ad089dc63f0621de02d752c91f7f36aba54ad9a",
         "type": "github"
       },
       "original": {
@@ -75,11 +67,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796156017,
-        "narHash": "sha256-D2iJAt1ophrx84/hNA5CFj0vErLR5qqRmoSzEL7hURY=",
+        "lastModified": 1796498120,
+        "narHash": "sha256-mnax++W++yZ6TZetREcCzLL1QBE7W7rmP9w09yisBAs=",
         "owner": "yarok-k",
         "repo": "barricade-wallpaper",
-        "rev": "f63156d52467ea18cd811571103da65b3626bd24",
+        "rev": "627ba361ec4ffda9acf91e478b37fc95bb34202c",
         "type": "github"
       },
       "original": {
