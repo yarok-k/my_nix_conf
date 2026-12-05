@@ -1,7 +1,7 @@
 { pkgs, ... }:
 let
   gitCmScript = pkgs.writeShellApplication {
-    name = "git-cm-helper";
+    name = "git-cmp-helper";
     runtimeInputs = with pkgs; [ git gawk coreutils ];
     text = ''
       msg="$1"
@@ -23,6 +23,7 @@ let
       else
         git commit -m "$msg" "$@"
       fi
+      git push
     '';
   };
 in
@@ -31,7 +32,7 @@ in
     enable = true;
     settings = {
       alias = {
-        cm = "!${gitCmScript}/bin/git-cm-helper";
+        cmp = "!${gitCmScript}/bin/git-cmp-helper";
       };
     };
   };

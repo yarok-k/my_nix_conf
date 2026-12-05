@@ -7,11 +7,19 @@
         ]
       },
       "locked": {
+<<<<<<< HEAD
         "lastModified": 1796278706,
         "narHash": "sha256-fAAT8FwTsEtJPPrVu03ZsUH9ttCxkvSddi7ImGWIr50=",
         "owner": "yarok-k",
         "repo": "barricade-bar",
         "rev": "9cec3a2ee4aaa2ccd2522b55aafad265f8a40ef2",
+=======
+        "lastModified": 1796495900,
+        "narHash": "sha256-xzwiGYuwq+uU1JKI8AKTiBo2O73kFI0ml6zU0xRhbUs=",
+        "owner": "yarok-k",
+        "repo": "barricade-bar",
+        "rev": "4176ac34eb1c85518895438c49d447ef8ae38e93",
+>>>>>>> d8c0859 (add: common/modules/nixos/system/security.nix,rice/modules/rice/home/barricade/desktop/config.bst rice/modules/rice/home/barricade/desktop/outputs.kdl)
         "type": "github"
       },
       "original": {
