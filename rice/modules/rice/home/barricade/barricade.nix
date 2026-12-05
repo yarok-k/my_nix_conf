@@ -9,7 +9,7 @@
 
   xdg.configFile."barricade/config.bst".source =
     config.lib.file.mkOutOfStoreSymlink
-      "${config.home.homeDirectory}/Dotfiles/nixos/rice/modules/rice/home/barricade/bar.bst";
+      "${config.home.homeDirectory}/Dotfiles/nixos/rice/modules/rice/home/barricade/config.bst";
   xdg.configFile."barricade/style.css".source =
     config.lib.file.mkOutOfStoreSymlink
       "${config.home.homeDirectory}/Dotfiles/nixos/rice/modules/rice/home/barricade/style.css";
