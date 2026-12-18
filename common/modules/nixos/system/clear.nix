@@ -5,7 +5,7 @@
 
   nix.gc = {
     automatic = true;
-    dates = "weekly";
+    dates = "dayly";
     options = "--delete-older-than 7d"; # Удалять поколения старше 7 дней
   };
 }

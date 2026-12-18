@@ -1,6 +1,6 @@
 {pkgs,...}:
 {
-  home.packgages = [
+  home.packages = [
     pkgs.fastfetch
   ];
 }
