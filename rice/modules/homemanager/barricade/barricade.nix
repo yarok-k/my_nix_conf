@@ -1,6 +1,6 @@
 { lib, config, pkgs, inputs, hostname, ... }:
 let
-  barricadeDir = "${config.home.homeDirectory}/Dotfiles/nixos/rice/modules/rice/home/barricade";
+  barricadeDir = "${config.home.homeDirectory}/Dotfiles/nixos/rice/modules/homemanager/barricade";
   hostDir = if hostname == "yarok-pc" then "desktop" else "laptop";
 in
 {

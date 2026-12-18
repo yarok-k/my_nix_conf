@@ -1,9 +1,5 @@
 { config, pkgs, ... }:
 {
-  imports = [
-    ../../gtk
-  ];
-
   gtk = {
     enable = true;
 
