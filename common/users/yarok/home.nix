@@ -17,7 +17,6 @@
     pkgs.tree
     #unstable pakages
     pkgs-unstable.zed-editor
-    pkgs-unstable.telegram-desktop
     pkgs-unstable.spotify
   ];
 
