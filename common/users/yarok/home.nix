@@ -7,7 +7,7 @@
 {
   home.stateVersion = "26.05"; # Ваша версия состояния Home Manager
   imports = [
-    ../../modules/nixos/home
+    ../../modules/homemanager
   ];
   home.packages = [
     #stable pakages

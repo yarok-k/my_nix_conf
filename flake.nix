@@ -84,7 +84,7 @@
             ./common/users
             ./common/pkgs
             ./work/modules/desktop-env.nix
-          #  ./work/modules/rice
+            ./work/modules/nixos
           ];
         };
 
@@ -105,7 +105,7 @@
             ./common/users
             ./common/pkgs
             ./work/modules/desktop-env.nix
-           # ./work/modules/rice
+            ./work/modules/nixos
           ];
         };
 
@@ -125,7 +125,7 @@
             ./common/users
             ./common/pkgs
             ./rice/modules/desktop-env.nix
-            ./rice/modules/rice
+            ./rice/modules/nixos
           ];
         };
 
@@ -145,7 +145,7 @@
             ./common/users
             ./common/pkgs
             ./rice/modules/desktop-env.nix
-            ./rice/modules/rice
+            ./rice/modules/nixos
           ];
         };
       };
