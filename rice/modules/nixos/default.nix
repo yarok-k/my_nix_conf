@@ -1,8 +1,10 @@
 { lib, ... }:
 
 {
-  imports = [
-    ./system/login.nix
-    ./system/gnome.nix
-  ];
+  imports = lib.filter
+    (path:
+      baseNameOf path != "default.nix" &&
+      lib.hasSuffix ".nix" (toString path)
+    )
+    (lib.filesystem.listFilesRecursive ./.);
 }

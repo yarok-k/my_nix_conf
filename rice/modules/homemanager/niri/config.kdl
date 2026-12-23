@@ -282,6 +282,7 @@ window-rule {
 
 // barricade
 include "~/.config/barricade/barricade.kdl"
+// spawn-at-startup ""
 // spawn-at-startup "barricade-bar"
 // spawn-at-startup "barricade-notifications"
 // spawn-at-startup "barricade-wallpaper" "-f" "~/Nextcloud/Photos/Wallpapers/HXSxMZBbsAAGOlj.jpg"
