@@ -1,4 +1,4 @@
-{ pkgs, pkgs-unstable, inputs, ... }:
+{pkgs-unstable, ... }:
 {
   home.packages = [
     pkgs-unstable.vesktop

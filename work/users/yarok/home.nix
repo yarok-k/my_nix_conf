@@ -1,4 +1,4 @@
-{ pkgs, pkgs-unstable, ... }:
+{ pkgs, ... }:
 
 {
   home.stateVersion = "26.05"; # Ваша версия состояния Home Manager
@@ -7,7 +7,7 @@
     ../../modules/homemanager
   ];
 
-  home.packages = with pkgs; [
+  home.packages = [
     pkgs.vim
   ];
 

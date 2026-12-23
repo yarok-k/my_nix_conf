@@ -1,4 +1,4 @@
-{ pkgs, pkgs-unstable, ... }:
+{ pkgs,... }:
 
 {
   home.stateVersion = "26.05"; # Ваша версия состояния Home Manager
