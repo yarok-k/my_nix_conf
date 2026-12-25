@@ -1,12 +1,12 @@
-output "DP-1" {
+output "DP-2" {
     mode "2560x1440@179.999"
     scale 1
     transform "270"
     position x=0 y=0
 
 }
-output "DP-2" {
-    mode "2560x1440@170.004"
+output "DP-3" {
+    mode "2560x1440@170.006"
     scale 1
     transform "normal"
     position x=1440 y=450
